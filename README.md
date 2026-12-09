@@ -524,6 +524,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | ANDES: Agent Native Data Evolving Synthesis Tool for Autonomous Instruction Alignment | arXiv | [paper](https://arxiv.org/abs/2606.01279) | [code](https://github.com/zzy1127/ANDES) |
   | 2026 | TabAgent: Distilling LLM Agent Components into Cheap Classifiers | arXiv | [paper](https://arxiv.org/abs/2602.16429) | [code](https://github.com/dolev31/TabAgent) |
   | 2026 | AutoTool: Efficient Tool Selection for Large Language Model Agents | AAAI | [paper](https://ojs.aaai.org/index.php/AAAI/article/view/40389) | [code](https://github.com/jingyio/AutoTool) |
+  | 2026 | Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization | arXiv | [paper](https://arxiv.org/abs/2609.34151) | N/A |
 
 
   </details>
